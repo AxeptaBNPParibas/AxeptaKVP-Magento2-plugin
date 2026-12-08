@@ -19,15 +19,6 @@ Le module Axepta BNP Paribas pour Magento 2 / Adobe Commerce permet d'accepter d
 
 **Version actuelle : 1.6.0**
 
-## Compatibilité
-
-| | Minimum | Maximum |
-|---|---|---|
-| Magento 2 / Adobe Commerce | 2.3.5 | 2.4.9 |
-| PHP | 7.1 | 8.4 |
-
-Magento 2 / Adobe Commerce **2.3.5** à **2.4.9**. La version de PHP utilisable dépend aussi de celle que supporte votre version de Magento 2.
-
 ## 💳 Moyens de paiement
 
 À activer par compte, selon le contrat souscrit :
